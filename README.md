@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Central-Star
 - 👀 I’m interested in chemistry games
-- 🌱 I’m currently learning AI and something else
+- 🌱 I’m currently learning AI
 - 📫 How to reach me: 3584228792@qq.com
 
 <!---
